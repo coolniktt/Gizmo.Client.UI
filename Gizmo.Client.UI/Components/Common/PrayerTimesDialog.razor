@@ -11,11 +11,11 @@
             <div class="giz-client-dialog__header__subtitle">Екатеринбург · 29 августа</div>
             @if (DisplayOptions.Closable)
             {
-                <IconButton SVGIcon="Icons.Close"
-                            Variant="ButtonVariants.Text"
-                            Size="ButtonSizes.Small"
-                            Class="close-btn"
-                            @onclick="CloseAsync" />
+                <button type="button"
+                        class="giz-prayer-dialog__close"
+                        aria-label="Закрыть расписание молитв"
+                        title="Закрыть"
+                        @onclick="CloseAsync">×</button>
             }
         </div>
 

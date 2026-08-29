@@ -20,7 +20,7 @@ namespace Gizmo.Client.UI
                 new DialogDisplayOptions
                 {
                     Closable = true,
-                    CloseOnClick = false
+                    CloseOnClick = true
                 });
         }
     }
