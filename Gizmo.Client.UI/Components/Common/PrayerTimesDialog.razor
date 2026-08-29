@@ -7,13 +7,13 @@
              aria-modal="true"
              aria-labelledby="giz-prayer-dialog-title">
         <div class="giz-client-dialog__header">
-            <div id="giz-prayer-dialog-title" class="giz-client-dialog__header__title">Время молитв</div>
+            <div id="giz-prayer-dialog-title" class="giz-client-dialog__header__title">Время намаза</div>
             <div class="giz-client-dialog__header__subtitle">Екатеринбург · 29 августа</div>
             @if (DisplayOptions.Closable)
             {
                 <button type="button"
                         class="giz-prayer-dialog__close"
-                        aria-label="Закрыть расписание молитв"
+                        aria-label="Закрыть расписание намаза"
                         title="Закрыть"
                         @onclick="CloseAsync">×</button>
             }
@@ -21,12 +21,12 @@
 
         <div class="giz-client-dialog__body">
             <div class="giz-prayer-dialog__next">
-                <span>Следующая молитва</span>
+                <span>Следующий намаз</span>
                 <strong>Аср · 18:12</strong>
                 <span>через 01:24</span>
             </div>
 
-            <div class="giz-prayer-dialog__times" aria-label="Расписание на сегодня">
+            <div class="giz-prayer-dialog__times" aria-label="Расписание намаза на сегодня">
                 <div><span>Фаджр</span><strong>04:18</strong></div>
                 <div><span>Восход</span><strong>05:52</strong></div>
                 <div><span>Зухр</span><strong>13:02</strong></div>
