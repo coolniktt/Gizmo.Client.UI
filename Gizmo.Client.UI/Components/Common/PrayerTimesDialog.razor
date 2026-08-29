@@ -1,0 +1,42 @@
+@namespace Gizmo.Client.UI.Components
+@inherits CustomDOMComponentBase
+
+<HostedDialog>
+    <section class="giz-client-dialog giz-prayer-dialog"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="giz-prayer-dialog-title">
+        <div class="giz-client-dialog__header">
+            <div id="giz-prayer-dialog-title" class="giz-client-dialog__header__title">Время молитв</div>
+            <div class="giz-client-dialog__header__subtitle">Екатеринбург · 29 августа</div>
+            @if (DisplayOptions.Closable)
+            {
+                <IconButton SVGIcon="Icons.Close"
+                            Variant="ButtonVariants.Text"
+                            Size="ButtonSizes.Small"
+                            Class="close-btn"
+                            @onclick="CloseAsync" />
+            }
+        </div>
+
+        <div class="giz-client-dialog__body">
+            <div class="giz-prayer-dialog__next">
+                <span>Следующая молитва</span>
+                <strong>Аср · 18:12</strong>
+                <span>через 01:24</span>
+            </div>
+
+            <div class="giz-prayer-dialog__times" aria-label="Расписание на сегодня">
+                <div><span>Фаджр</span><strong>04:18</strong></div>
+                <div><span>Восход</span><strong>05:52</strong></div>
+                <div><span>Зухр</span><strong>13:02</strong></div>
+                <div class="is-next"><span>Аср</span><strong>18:12</strong></div>
+                <div><span>Магриб</span><strong>20:09</strong></div>
+                <div><span>Иша</span><strong>21:37</strong></div>
+            </div>
+
+            <p class="giz-prayer-dialog__method">Метод расчёта: ДУМ РФ · Аср: ханафитский</p>
+            <p class="giz-prayer-dialog__notice">Демонстрационные данные M00. Боевой источник и часовой пояс будут приходить из Gizmo Prayer Agent.</p>
+        </div>
+    </section>
+</HostedDialog>
